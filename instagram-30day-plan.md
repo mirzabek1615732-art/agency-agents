@@ -1,5 +1,7 @@
 # 30-day plan — @mirzabek.ielts (Instagram Curator output, 2026-11-29)
 
+> **UPDATE (2026-11-29): Ep 6 is posted (2.3K views in ~5 h). Calendar now = Ali every 2 days starting 7-qism, user's own video on the days between. Shift the episode numbers in the table by +1 (day 1 = 7-qism).**
+>
 > **NOTE (2026-11-29): the Ali episode topics for 6-20 in the calendar were drafted before reading the series bible (`remotion` repo, `projects/ali-ielts-reel/SERIES.md`). Episode 6 is already rendered (New Year special). Re-map topics to the bible before using. See instagram-memory.md.**
 >
 > **Goal now: maximize followers and views. No course is planned.** Episode numbers shifted: last published = 5, calendar starts at 6-qism. Telegram = optional free channel, not a sales funnel.

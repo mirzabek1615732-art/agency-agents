@@ -32,14 +32,16 @@ Last updated: 2026-11-29 (answers + age split + Telegram screenshots added). Rea
 - Location of offline lessons: Nurota, Navoiy region, Uzbekistan.
 - Telegram = a free channel "Bakhriddinov School" (76 subscribers, created ~12 Nov 2026), not a course yet. Pinned welcome post (English) with results: IELTS Academic 8.0 (Listening 9.0, Reading 8.5, Writing 7.0, Speaking 7.0), National Certificate Multilevel C1 (overall 70; 75/75/68/63). Content: tips, writing/speaking samples, daily vocabulary & grammar, exam strategies, cartoon "fun fact" posts mixing Uzbek + English phrases. Questions contact: @M_Bakhriddinov. User name in the channel: Mirzabek Bakhriddinov.
 
+## DECISION (2026-11-29, user): Ali episode every 2 days + the user's own videos on the days in between (so ~1 post/day). Claude and agents have full freedom to change the plan/scripts. The remotion repo's `projects/CLAUDE.md` rule 'Ali is secondary, 1-2 per month' is SUPERSEDED by this decision (suggest updating that file on the user's side).
+- Ep 6 (New Year special) was POSTED on 2026-11-29 ~5 h before the screenshot and had 2.3K views so far. Last published Ali = 6; next to make = 7-qism. The user used ChatGPT only for the original prompts; scripts and production are now done by Claude + agents.
+
 ## Confirmed later (2026-11-29)
-- Last published Ali episode = 5; next is 6-qism (calendar renumbered).
+- (superseded) last published was 5 before ep 6 was posted; see DECISION above.
 - No online course planned now. Student consent: user has full consent. User checks facts before posting.
 - User does NOT use Higgsfield: all Ali animations/scripts are produced by Claude in other chats.
 
 ## Open questions (ask the user, then record answers here)
-- Conflict to settle: user's own brand rules (remotion repo `projects/CLAUDE.md`) say animations are a SECONDARY format (1-2/month), teacher face/voice first, goal = students for online + offline classes. Current instruction: grow followers/views, no online course for now, and Ali every 2 days is sustainable. Ask whether Ali stays the main format or the teacher on-camera clips stay primary, and whether offline classes in Nurota still need students.
-- Ep 6 (New Year special) is already rendered but NOT yet published (user says last published = 5). Plan calendar topics for 6-20 were written before reading the series bible; replace them with the bible's real episode ideas.
+- Whether offline classes in Nurota still need students (brand rules in the remotion repo mention students; user now says no online course, just followers/views).
 - Whisper accuracy for Uzbek captions is unverified — test one clip.
 
 ## Tools chosen (Windows, Claude Code on user's PC)
@@ -50,7 +52,7 @@ Last updated: 2026-11-29 (answers + age split + Telegram screenshots added). Rea
 
 ## Files
 - 30-day plan (audit, bios, highlights, day-by-day calendar in Uzbek, experiments, targets, risks): `instagram-30day-plan.md`.
-- Next suggested step: read the Ali series memory repo, then write Uzbek scripts for Ali episodes 6-10 (days 1-9 of the plan) with cliffhangers and 'next episode' end cards.
+- Next suggested step: read the Ali series memory repo, then write/produce Ali episodes 7-10 and the user's own-video scripts (see `instagram-scripts-batch1.md` if present) with cliffhangers and 'next episode' end cards.
 
 ## How to resume in a new chat
 Open this repo (mirzabek1615732-art/agency-agents, branch ccr-beea6325-4fylzx) so CLAUDE.md loads this file, or say: 'read instagram-memory.md and instagram-30day-plan.md and continue'.
