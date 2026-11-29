@@ -52,7 +52,7 @@ Last updated: 2026-11-29 (answers + age split + Telegram screenshots added). Rea
 
 ## Files
 - 30-day plan (audit, bios, highlights, day-by-day calendar in Uzbek, experiments, targets, risks): `instagram-30day-plan.md`.
-- Next suggested step: read the Ali series memory repo, then write/produce Ali episodes 7-10 and the user's own-video scripts (see `instagram-scripts-batch1.md` if present) with cliffhangers and 'next episode' end cards.
+- Next suggested step: read the Ali series memory repo, then write/produce Ali episodes 7-10 and the user's own-video scripts (see `instagram-scripts-batch1.md`) with cliffhangers and 'next episode' end cards.
 
 ## How to resume in a new chat
 Open this repo (mirzabek1615732-art/agency-agents, branch ccr-beea6325-4fylzx) so CLAUDE.md loads this file, or say: 'read instagram-memory.md and instagram-30day-plan.md and continue'.
@@ -63,3 +63,6 @@ Open this repo (mirzabek1615732-art/agency-agents, branch ccr-beea6325-4fylzx) s
 - Cast: Ali (rigged SVG, never redesign: navy hair, blue hoodie, yellow button), Ustoz (writing teacher), Qorbobo (Santa-like, ep6). Voices: ElevenLabs only from ep6 (narrator = Javohir clone, Ali = Akmal +4 semitones, Qorbobo = Farruh). Never invent voice IDs.
 - Episode formula: 45-55 s, 1080x1920, 30 fps; hook text on frame 0 + badge "N-QISM · SKILL"; problem -> escalation -> reveal with 2-3 steps -> trap/nuance -> improvement (never a guaranteed band) -> ending with a two-choice question, follow tap, "ALI BILAN IELTS O'RGAN!", "Keyingi qism: tez orada!". Required: official school logo watermark on every video; no emoji in renders; Uzbek captions, English for example phrases. Mastering ~-16 LUFS (README says -14 for original ep1).
 - Caption template and hashtags are in SERIES.md.
+
+## Scripts status
+- `instagram-scripts-batch1.md` (2026-11-29): Ali eps 7-10 scripts (script.json-style lines + captions) and 10 teacher clips T1-T10, posting rhythm, A/B tests. All Uzbek needs native check; IELTS facts marked VERIFY. Next: Ali ep 11 (first full mock result) needs its own script. Recording plan: batch-record teacher clips (T4, T1, T2, T3, T5 for the next 9 days + T7, T8 as backups). T1/T3 add Ali ep 7/9 cutaways after those episodes exist.
