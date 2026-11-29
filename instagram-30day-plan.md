@@ -1,5 +1,7 @@
 # 30-day plan — @mirzabek.ielts (Instagram Curator output, 2026-11-29)
 
+> **Goal now: maximize followers and views. No course is planned.** Episode numbers shifted: last published = 5, calendar starts at 6-qism. Telegram = optional free channel, not a sales funnel.
+
 All Uzbek text is a draft: **needs native-speaker check**. Items marked (heuristic) are common practice, not confirmed Instagram rules. Targets are to adjust, not predictions. See `instagram-memory.md` for the baseline and context.
 
 ## 1. Audit
@@ -52,40 +54,40 @@ Name field: `Mirzabek | IELTS & Multilevel` (alt: `Mirzabek | IELTS 8.0 Ustozi`)
 1. Boshlang (Ali waving) — "start here" 4 frames. 2. Ali qismlari (popcorn) — episode links. 3. Ustoz (diploma) — about you. 4. Multilevel (certificate) — explained + real results. 5. Natijalar (trophy) — verified, consented results only. 6. Bepul (gift) — add week 3. 7. Savollar (question mark) — FAQ. Max 6-7 highlights.
 
 ## 4. Calendar
-Assumptions: last published episode is 6 (confirm; renumber if not). Ali episodes on odd days (7-21), teacher clips days 2, 6, 10, 14, 16, 20, 22, 26, 30, carousels days 4/12/18/24, recap day 8, Live day 28. Every Ali episode ends on a cliffhanger. Caption disclaimer: "Ali is a fictional character. Results differ for everyone." No score guarantees. Weeks 1-2 growth only; week 3 soft Telegram link + free item; week 4 free challenge then paid course.
+Assumptions: last published episode is 5 (confirmed by user 2026-11-29), so the next is 6. Ali episodes on odd days (6-20), teacher clips days 2, 6, 10, 14, 16, 20, 22, 26, 30, carousels days 4/12/18/24, recap day 8, Live day 28. Every Ali episode ends on a cliffhanger. Caption disclaimer: "Ali is a fictional character. Results differ for everyone." No score guarantees. **Update 2026-11-29: the user does NOT plan to sell an online course for now. Focus = followers and views only.** Telegram is an optional free community (no sales). Ignore course/'kurs' CTAs below; they were replaced.
 
 | Day | Format | Topic | Hook (Uzbek) | CTA | Story idea |
 |---|---|---|---|---|---|
-| 1 | Reel Ali | 7-qism Speaking Part 2 | Ali Speaking'da 1 daqiqa gapirishi kerak edi... 12-soniyada jim bo'lib qoldi | 8-qism ertaga. Follow qiling | Poll: Speaking'da jim qolganmisiz? |
+| 1 | Reel Ali | 6-qism Speaking Part 2 | Ali Speaking'da 1 daqiqa gapirishi kerak edi... 12-soniyada jim bo'lib qoldi | 7-qism ertaga. Follow qiling | Poll: Speaking'da jim qolganmisiz? |
 | 2 | Reel teacher | 3 phrases for Part 2 | Speaking'da jim qolsangiz, shu 3 ta iborani ayting | Saqlab qo'ying | Behind the scenes; question box |
-| 3 | Reel Ali | 8-qism Speaking Part 3 | Examiner Ali'dan "Nega?" deb so'radi. U "Because" dan nariga o'ta olmadi | 9-qism uchun Follow | Share Reel |
+| 3 | Reel Ali | 7-qism Speaking Part 3 | Examiner Ali'dan "Nega?" deb so'radi. U "Because" dan nariga o'ta olmadi | 8-qism uchun Follow | Share Reel |
 | 4 | Carousel | Speaking 7.0: 5 steps | Speaking'da 6.0 dan 7.0 ga o'tish uchun 5 ta narsa | Saqlab qo'ying, do'stingizga yuboring | Quiz sticker |
-| 5 | Reel Ali | 9-qism Writing Task 2 | Ali essay yozdi. Natija: 5.5. Sabab kulgili edi... | Sabab 10-qismda. Follow | Poll: Writing qiyinmi? |
+| 5 | Reel Ali | 8-qism Writing Task 2 | Ali essay yozdi. Natija: 5.5. Sabab kulgili edi... | Sabab 8-qismda. Follow | Poll: Writing qiyinmi? |
 | 6 | Reel teacher | Most common Writing mistake | O'quvchilarimdagi eng katta Writing xatosi | Xatolar ro'yxati kerakmi? Izohga "ESSAY" deb yozing | Count ESSAY comments (demand test) |
-| 7 | Reel Ali | 10-qism Listening trap | Ali javobni aniq eshitdi. Lekin baribir xato yozdi. Nega? | 11-qism uchun Follow | Week 1 recap, question box |
+| 7 | Reel Ali | 9-qism Listening trap | Ali javobni aniq eshitdi. Lekin baribir xato yozdi. Nega? | 10-qism uchun Follow | Week 1 recap, question box |
 | 8 | Reel recap | Ali va IELTS 1-10 | Ali va IELTS'ni boshidan ko'rmaganlar uchun 45 soniyada | To'liq qismlar profilimda. Follow | Update highlight |
-| 9 | Reel Ali | 11-qism Reading time | 40 ta savol, 60 daqiqa. Ali 25-daqiqada hali 2-matnda edi | 12-qism uchun Follow | Poll |
+| 9 | Reel Ali | 10-qism Reading time | 40 ta savol, 60 daqiqa. Ali 25-daqiqada hali 2-matnda edi | 11-qism uchun Follow | Poll |
 | 10 | Reel teacher | Saving time in Reading | Reading'da vaqt yetmayaptimi? Shu tartibda o'qing | Saqlang | Answer week-1 questions |
-| 11 | Reel Ali | 12-qism Multilevel vs IELTS | Ali: "Multilevel va IELTS bir xilmi?" Qorbobo kulib yubordi | Izohda yozing: IELTS yoki Multilevel | Poll |
+| 11 | Reel Ali | 11-qism Multilevel vs IELTS | Ali: "Multilevel va IELTS bir xilmi?" Qorbobo kulib yubordi | Izohda yozing: IELTS yoki Multilevel | Poll |
 | 12 | Carousel | IELTS vs Multilevel table | IELTS yoki Multilevel? Jadvalda solishtirdim | Saqlab qo'ying | Share + sticker (verify facts first) |
-| 13 | Reel Ali | 13-qism "very good" | Ali "very good" deb yozdi. Examiner qovog'ini uydi | 14-qism uchun Follow | Quiz |
+| 13 | Reel Ali | 12-qism "very good" | Ali "very good" deb yozdi. Examiner qovog'ini uydi | 13-qism uchun Follow | Quiz |
 | 14 | Reel teacher | 5 alternatives to "very good" | "Very good" deyishni bas qiling. Buning o'rniga: | Saqlang, do'stingizga yuboring | Week 2 recap |
-| 15 | Reel Ali | 14-qism first mock result | Ali birinchi mock test natijasini ochdi... | Natija 15-qismda. Follow | **Funnel 1:** link sticker to free Telegram item |
+| 15 | Reel Ali | 13-qism first mock result | Ali birinchi mock test natijasini ochdi... | Natija 13-qismda. Follow | Optional: link sticker to free Telegram channel |
 | 16 | Reel teacher | After a low mock | Mock'dan past ball oldingizmi? Birinchi qiladigan 3 ish | To'liq reja Telegramda, bio'dagi link | Remind about item |
-| 17 | Reel Ali | 15-qism Qorbobo's exercise | Qorbobo Ali'ga 1 ta mashq berdi. Ali kuldi... 3 kundan keyin | 16-qism uchun Follow | Poll: mashqni sinaysizmi? |
+| 17 | Reel Ali | 14-qism Qorbobo's exercise | Qorbobo Ali'ga 1 ta mashq berdi. Ali kuldi... 3 kundan keyin | 15-qism uchun Follow | Poll: mashqni sinaysizmi? |
 | 18 | Carousel | 30-day prep template | IELTS'ga tayyorlanish rejasi: 30 kunlik shablon | To'liq shablon Telegramda | Link sticker |
-| 19 | Reel Ali | 16-qism practising alone | Ali do'sti bilan tortishdi: Speaking'ni yolg'iz mashq qilsa bo'ladimi? | Do'stingizni belgilang | Tag a partner |
-| 20 | Reel teacher | 10 min solo Speaking | Speaking'ni yolg'iz mashq qilish: 10 daqiqa | Telegramda 7 kunlik challenge ochilmoqda. Bio'dagi link | **Funnel 2:** announce free challenge |
-| 21 | Reel Ali | 17-qism Ali joins challenge | Ali challenge'ga qo'shildi. Birinchi kun... | 18-qism uchun Follow | Countdown sticker |
+| 19 | Reel Ali | 15-qism practising alone | Ali do'sti bilan tortishdi: Speaking'ni yolg'iz mashq qilsa bo'ladimi? | Do'stingizni belgilang | Tag a partner |
+| 20 | Reel teacher | 10 min solo Speaking | Speaking'ni yolg'iz mashq qilish: 10 daqiqa | Telegramda 7 kunlik challenge ochilmoqda. Bio'dagi link | Announce free community challenge (optional) |
+| 21 | Reel Ali | 16-qism Ali joins challenge | Ali challenge'ga qo'shildi. Birinchi kun... | 17-qism uchun Follow | Countdown sticker |
 | 22 | Reel teacher | Challenge announcement | 7 kunlik Speaking challenge: kim bor? | Link bio'da | Sign-ups (scarcity only if true) |
-| 23 | Reel Ali | 18-qism day 3, wants to quit | Ali challenge'ning 3-kunida taslim bo'lmoqchi edi | 19-qism uchun Follow | Challenge reminders |
+| 23 | Reel Ali | 17-qism day 3, wants to quit | Ali challenge'ning 3-kunida taslim bo'lmoqchi edi | 18-qism uchun Follow | Challenge reminders |
 | 24 | Carousel | Real student progress (consent) | O'quvchi Speaking'da qanday o'sdi (ruxsat bilan) | Savollar bo'lsa Telegramga yozing | Permitted screenshot + FAQ |
-| 25 | Reel Ali | 19-qism plateau | Ali 3 kundir bir joyda turibdi. Sabab nima? | 20-qism uchun Follow | Challenge highlights |
-| 26 | Reel teacher | Who the course is for | Mening kursim hamma uchun emas. Mana kimga mos: | Tafsilotlar Telegramda, bio'dagi link | **Funnel 3:** FAQ story |
-| 27 | Reel Ali | 20-qism last week before exam | Ali imtihonga 7 kun qoldi. Hamma narsa tayyormi? | 21-qism: fasl finali. Follow | Challenge wrap-up |
+| 25 | Reel Ali | 18-qism plateau | Ali 3 kundir bir joyda turibdi. Sabab nima? | 19-qism uchun Follow | Challenge highlights |
+| 26 | Reel teacher | Who is Ali's teacher? | Ali'ning ustozi kim? 8.0 olgan ustoz nima deydi | Savolingizni izohga yozing. Follow | FAQ story (no sales) |
+| 27 | Reel Ali | 19-qism last week before exam | Ali imtihonga 7 kun qoldi. Hamma narsa tayyormi? | 20-qism: fasl finali. Follow | Challenge wrap-up |
 | 28 | Live + Stories | Live Q&A | IELTS bo'yicha savol-javob | Telegramga qo'shiling | Announce a day before; save to highlights |
-| 29 | Reel Ali | 21-qism season finale | Ali imtihon xonasiga kirdi... Natija? | Natija 2-faslda. Follow va Telegramda birinchi bo'ling | Cliffhanger poll |
-| 30 | Reel teacher | 30-day report | 30 kunda nimalar o'zgardi (raqamlar bilan) | Kursga qiziqsangiz, bio'dagi link | Final offer + FAQ |
+| 29 | Reel Ali | 20-qism season finale | Ali imtihon xonasiga kirdi... Natija? | Natija 2-faslda. Follow va Telegramda birinchi bo'ling | Cliffhanger poll |
+| 30 | Reel teacher | 30-day report | 30 kunda nimalar o'zgardi (raqamlar bilan) | 2-fasl yaqinda. Follow | Thank-you + poll for season 2 topics |
 
 ### Weekly experiments (small samples — treat as hints)
 - **E1 wk1 Reel ending:** spoken "Follow for the next episode" vs on-screen "next episode" card. Metric: follows per 1K views; target +20%.
@@ -117,7 +119,7 @@ Month: net +180 to +230 base case (+400 stretch needs a second ~15K-view Reel); 
 - Verify the IELTS vs Multilevel comparison before posting day 12.
 
 ## 8. Questions — status (answers 2026-11-29; see instagram-memory.md)
-Answered: production sustainable (AI-made animation, every 2 days OK); some Reels were boosted, unboosted Reels got ~10K/7K/5K; Telegram is a free channel (76 subs) with a pinned welcome post; offline city Nurota, Navoiy; age split is mostly 25-34 (53.2%), 13-17 only 5.8% (so the minors risk in section 7 is smaller than assumed). Still open: last Ali episode number, paid course details, student consent.
+Updated 2026-11-29: last Ali episode = 5; student consent: full consent confirmed; no course planned. Answered: production sustainable (AI-made animation, every 2 days OK); some Reels were boosted, unboosted Reels got ~10K/7K/5K; Telegram is a free channel (76 subs) with a pinned welcome post; offline city Nurota, Navoiy; age split is mostly 25-34 (53.2%), 13-17 only 5.8% (so the minors risk in section 7 is smaller than assumed). Still open: last Ali episode number, paid course details, student consent.
 
 Original list:
 1. Who produces the animation and how fast? 2. Any Reels boosted with ads? 3. Telegram offer: free/paid, price, schedule? 4. City for offline lessons? 5. Number of the last published Ali episode? 6. Age split in Insights? 7. Telegram pinned welcome + free item ready by day 15? 8. Written consent from students whose results are shown?

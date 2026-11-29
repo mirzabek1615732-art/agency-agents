@@ -4,7 +4,7 @@ Last updated: 2026-11-29 (answers + age split + Telegram screenshots added). Rea
 
 ## Who / goal
 - Mirzabek, IELTS teacher: IELTS 8.0, Multilevel C1 (70), 3 years teaching, 100+ students, online + offline lessons.
-- Phase 1: grow Instagram followers as much as possible (short videos). Phase 2: funnel followers into the paid online IELTS course via Telegram (t.me/bakhriddinovschool).
+- CURRENT GOAL (updated 2026-11-29): grow Instagram followers and views as much as possible. The user does NOT plan to run an online course for now — no sales funnel. Telegram (t.me/bakhriddinovschool) is an optional free channel/community only.
 - Never promise guaranteed scores. Check IELTS facts against official sources.
 
 ## Account baseline (Insights, 30 days to 28 Nov 2026, ~2 weeks after starting to post)
@@ -23,8 +23,8 @@ Last updated: 2026-11-29 (answers + age split + Telegram screenshots added). Rea
 ## Decisions / strategy
 - Language: Uzbek first (English only inside lesson content). NOT English talking-head (earlier draft plan assumed that and was wrong).
 - Cadence: 1 Ali episode every 2 days + 2 teacher-on-camera clips/week + daily Stories.
-- Funnel: Instagram -> Telegram (free lesson/pinned start-here) -> course. Test keyword CTA on 1-2 Reels only.
-- Weekly review (Sunday): follows per Reel, shares, saves, bio-link taps, Telegram joins.
+- No funnel/sales for now. Telegram is optional free community; keep bio link simple. Focus metrics: views, follows per 1K views, shares, saves.
+- Weekly review (Sunday): views, follows per Reel, shares, saves, profile visits.
 
 ## Answers from the user (2026-11-29)
 - Production: Claude/AI produces the Ali animations; user says they CAN sustain an episode every 2 days.
@@ -32,11 +32,13 @@ Last updated: 2026-11-29 (answers + age split + Telegram screenshots added). Rea
 - Location of offline lessons: Nurota, Navoiy region, Uzbekistan.
 - Telegram = a free channel "Bakhriddinov School" (76 subscribers, created ~12 Nov 2026), not a course yet. Pinned welcome post (English) with results: IELTS Academic 8.0 (Listening 9.0, Reading 8.5, Writing 7.0, Speaking 7.0), National Certificate Multilevel C1 (overall 70; 75/75/68/63). Content: tips, writing/speaking samples, daily vocabulary & grammar, exam strategies, cartoon "fun fact" posts mixing Uzbek + English phrases. Questions contact: @M_Bakhriddinov. User name in the channel: Mirzabek Bakhriddinov.
 
+## Confirmed later (2026-11-29)
+- Last published Ali episode = 5; next is 6-qism (calendar renumbered).
+- No online course planned now. Student consent: user has full consent. User checks facts before posting.
+- User does NOT use Higgsfield: all Ali animations/scripts are produced by Claude in other chats, and a separate git memory holds the Ali series (repo/location not yet identified for this session — ask the user which repo, then record it here).
+
 ## Open questions (ask the user, then record answers here)
-- Number of the last published Ali episode (plan assumes 6; renumber if different).
-- What will the paid course be: format, price, schedule, start date? (Telegram is free content only so far.)
-- Written consent from students whose results are shown?
-- Time available per week; is the animation workflow tool-based (e.g. Higgsfield in this session) or manual?
+- Which git repo holds the Ali series memory (characters, episode list, style)? Read it before writing new episodes.
 - Whisper accuracy for Uzbek captions is unverified — test one clip.
 
 ## Tools chosen (Windows, Claude Code on user's PC)
@@ -47,7 +49,7 @@ Last updated: 2026-11-29 (answers + age split + Telegram screenshots added). Rea
 
 ## Files
 - 30-day plan (audit, bios, highlights, day-by-day calendar in Uzbek, experiments, targets, risks): `instagram-30day-plan.md`.
-- Next suggested step: write Uzbek scripts for Ali episodes (days 1-9 of the plan) with cliffhangers and 'next episode' end cards.
+- Next suggested step: read the Ali series memory repo, then write Uzbek scripts for Ali episodes 6-10 (days 1-9 of the plan) with cliffhangers and 'next episode' end cards.
 
 ## How to resume in a new chat
 Open this repo (mirzabek1615732-art/agency-agents, branch ccr-beea6325-4fylzx) so CLAUDE.md loads this file, or say: 'read instagram-memory.md and instagram-30day-plan.md and continue'.
