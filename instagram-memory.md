@@ -35,10 +35,11 @@ Last updated: 2026-11-29 (answers + age split + Telegram screenshots added). Rea
 ## Confirmed later (2026-11-29)
 - Last published Ali episode = 5; next is 6-qism (calendar renumbered).
 - No online course planned now. Student consent: user has full consent. User checks facts before posting.
-- User does NOT use Higgsfield: all Ali animations/scripts are produced by Claude in other chats, and a separate git memory holds the Ali series (repo/location not yet identified for this session — ask the user which repo, then record it here).
+- User does NOT use Higgsfield: all Ali animations/scripts are produced by Claude in other chats.
 
 ## Open questions (ask the user, then record answers here)
-- Which git repo holds the Ali series memory (characters, episode list, style)? Read it before writing new episodes.
+- Conflict to settle: user's own brand rules (remotion repo `projects/CLAUDE.md`) say animations are a SECONDARY format (1-2/month), teacher face/voice first, goal = students for online + offline classes. Current instruction: grow followers/views, no online course for now, and Ali every 2 days is sustainable. Ask whether Ali stays the main format or the teacher on-camera clips stay primary, and whether offline classes in Nurota still need students.
+- Ep 6 (New Year special) is already rendered but NOT yet published (user says last published = 5). Plan calendar topics for 6-20 were written before reading the series bible; replace them with the bible's real episode ideas.
 - Whisper accuracy for Uzbek captions is unverified — test one clip.
 
 ## Tools chosen (Windows, Claude Code on user's PC)
@@ -53,3 +54,10 @@ Last updated: 2026-11-29 (answers + age split + Telegram screenshots added). Rea
 
 ## How to resume in a new chat
 Open this repo (mirzabek1615732-art/agency-agents, branch ccr-beea6325-4fylzx) so CLAUDE.md loads this file, or say: 'read instagram-memory.md and instagram-30day-plan.md and continue'.
+
+## Ali series source of truth (user's own repo)
+- Repo: `mirzabek1615732-art/remotion` (a fork of remotion), project `projects/ali-ielts-reel/`. READ `projects/ali-ielts-reel/SERIES.md` (series bible) and `projects/CLAUDE.md` (brand rules) BEFORE writing any episode. Branch with episodes 1-5: `claude/uzbek-ielts-animated-reel-v4tg68`. Ep 6 (New Year special "Ali Qorbobodan IELTS 8.0 so'radi!", 63 s, ElevenLabs voices) is on branch `claude/friendly-hawking-ewb6b8`: `projects/ali-ielts-reel/src/episodes/ep06/`, outputs in `projects/ali-ielts-reel/output/`. Also `projects/personal-brand/` (BRAND_PLAN.md, PROFILE.md - PROFILE.md is still a TODO template; its 12 Nov audience note 13-17 = 45.6% is outdated vs current 5.8%). School logo/brand in `claude-code-video-toolkit/brands/bakhriddinov-school`.
+- Episodes: 1 posted (intro); 2 "Ali qaytdi!" Speaking 7.0 (made outside repo); 3 Reading "Vaqt qayerga ketdi?!"; 4 Listening "thirteenmi yoki thirty?!"; 5 Writing "professor bo'lib ketgan Ali!" (64.5 s); 6 New Year special (rendered). Next ideas in bible: Listening 2 "Ali va spelling tuzog'i", Writing Task 2 "Ali 250 so'zga yetolmadi", Vocabulary "Ali va 'very good' kasalligi".
+- Cast: Ali (rigged SVG, never redesign: navy hair, blue hoodie, yellow button), Ustoz (writing teacher), Qorbobo (Santa-like, ep6). Voices: ElevenLabs only from ep6 (narrator = Javohir clone, Ali = Akmal +4 semitones, Qorbobo = Farruh). Never invent voice IDs.
+- Episode formula: 45-55 s, 1080x1920, 30 fps; hook text on frame 0 + badge "N-QISM · SKILL"; problem -> escalation -> reveal with 2-3 steps -> trap/nuance -> improvement (never a guaranteed band) -> ending with a two-choice question, follow tap, "ALI BILAN IELTS O'RGAN!", "Keyingi qism: tez orada!". Required: official school logo watermark on every video; no emoji in renders; Uzbek captions, English for example phrases. Mastering ~-16 LUFS (README says -14 for original ep1).
+- Caption template and hashtags are in SERIES.md.

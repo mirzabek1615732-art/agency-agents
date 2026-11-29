@@ -1,5 +1,7 @@
 # 30-day plan — @mirzabek.ielts (Instagram Curator output, 2026-11-29)
 
+> **NOTE (2026-11-29): the Ali episode topics for 6-20 in the calendar were drafted before reading the series bible (`remotion` repo, `projects/ali-ielts-reel/SERIES.md`). Episode 6 is already rendered (New Year special). Re-map topics to the bible before using. See instagram-memory.md.**
+>
 > **Goal now: maximize followers and views. No course is planned.** Episode numbers shifted: last published = 5, calendar starts at 6-qism. Telegram = optional free channel, not a sales funnel.
 
 All Uzbek text is a draft: **needs native-speaker check**. Items marked (heuristic) are common practice, not confirmed Instagram rules. Targets are to adjust, not predictions. See `instagram-memory.md` for the baseline and context.
