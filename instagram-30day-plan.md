@@ -116,5 +116,8 @@ Month: net +180 to +230 base case (+400 stretch needs a second ~15K-view Reel); 
 - A/B tests on Instagram are noisy. Algorithm claims (first hour, hashtags, active times, Live) are heuristic.
 - Verify the IELTS vs Multilevel comparison before posting day 12.
 
-## 8. Open questions (answer, then update instagram-memory.md)
+## 8. Questions — status (answers 2026-11-29; see instagram-memory.md)
+Answered: production sustainable (AI-made animation, every 2 days OK); some Reels were boosted, unboosted Reels got ~10K/7K/5K; Telegram is a free channel (76 subs) with a pinned welcome post; offline city Nurota, Navoiy; age split is mostly 25-34 (53.2%), 13-17 only 5.8% (so the minors risk in section 7 is smaller than assumed). Still open: last Ali episode number, paid course details, student consent.
+
+Original list:
 1. Who produces the animation and how fast? 2. Any Reels boosted with ads? 3. Telegram offer: free/paid, price, schedule? 4. City for offline lessons? 5. Number of the last published Ali episode? 6. Age split in Insights? 7. Telegram pinned welcome + free item ready by day 15? 8. Written consent from students whose results are shown?
