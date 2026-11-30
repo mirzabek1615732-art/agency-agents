@@ -75,3 +75,6 @@ Open this repo (mirzabek1615732-art/agency-agents, branch ccr-beea6325-4fylzx) s
 
 ## Ep 7 build (2026-11-30)
 - User chose to build episodes in their usual chat (not here). Ready-to-paste build prompt for Ep 7: `instagram-ep7-build-prompt.md`. Ep 6 is already posted; ep 7 next, then ep 8-10 (`instagram-scripts-batch1.md`), ep 11 (`instagram-ep11.md`). For each later episode, create a similar build prompt from the script. Ask the user for the result/views after each post and record them here.
+
+## Recording sheet (2026-11-30)
+- `instagram-record-week1.md`: batch-recording sheet for this week's own videos (T4, T5, T2, T1, T3 + backups T7, T8), with hook A/B, spoken script, on-screen text and end cards. User will record all at once. After posting, record views/follows per clip here.
