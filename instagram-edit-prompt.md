@@ -38,3 +38,17 @@ If you hit a limit (disk, time, download blocked, tools missing), stop and tell 
 ```
 
 After the new chat finishes: tell Claude the results (views, average watch, 3-s hold, shares, saves, follows per clip) so the memory and next scripts improve.
+
+---
+## Add this TOOLS block to the prompt (for a local session on your PC)
+
+```
+TOOLS (use my own GitHub forks; ask me before installing anything and tell me what each install does)
+1. Basics: ffmpeg (winget install Gyan.FFmpeg), Node.js LTS, Python 3.11+, git. Check each with --version after installing and tell me if I must restart the app.
+2. video-use (editing skill): https://github.com/mirzabek1615732-art/video-use . Read its install.md and follow it: install the repo, register the skill for this agent, and ask me to paste my ElevenLabs API key when it needs one (transcription with ElevenLabs Scribe, language Uzbek). It cuts filler/dead space, applies a light auto color grade, adds 30 ms audio fades at cuts, burns subtitles, and can make animation overlays with Remotion/HyperFrames/PIL.
+3. Remotion for the graphics/overlays: reuse my repo https://github.com/mirzabek1615732-art/remotion (projects/ali-ielts-reel has the theme, fonts, school watermark and audio helpers) or run `npm create video` in a new folder.
+4. Audio cleanup: first try ffmpeg filters (arnndn / afftdn + loudnorm). Only if the voice is still noisy, try DeepFilterNet (pip install deepfilternet; https://github.com/mirzabek1615732-art/DeepFilterNet). It is heavy on Windows: if it fails after one honest attempt, stay with the ffmpeg filters and tell me.
+5. Color: start with video-use's light auto grade. If a clip looks off (yellow/blue cast, dark face), use https://github.com/mirzabek1615732-art/color-grade-ai (python scripts: footage_type.py, auto_grade.py, lut_apply.py) on one frame, show me before/after, and apply the same LUT to all clips so they match. Keep my skin tone natural; no heavy filters.
+School logo/brand files are in https://github.com/mirzabek1615732-art/claude-code-video-toolkit (brands/bakhriddinov-school).
+Never paste my API keys into files that go to GitHub, and do not push anything to GitHub.
+```
