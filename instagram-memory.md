@@ -90,3 +90,4 @@ Open this repo (mirzabek1615732-art/agency-agents, branch ccr-beea6325-4fylzx) s
 
 ## Shoot scripts (2026-11-30)
 - Own-video series 'XATO #N' (one mistake, one fix; end card 'Keyingi: XATO #N+1'), 13 clips: `instagram-shoot-day-plan.md` (print first), `instagram-shoot-script-part1.md` (XATO #1-#5), `instagram-shoot-script-part2.md` (XATO #6-#13). Each clip has a CAMERA SHEET (print) and EDITOR SHEET. Posting order: C1, C4, C3, C5, C2, then C6..C13. Record in two sessions (A: #1-#5, B: #6-#13). After posting record views, avg watch, shares, saves, follows per clip here.
+- `instagram-record-this.md`: shortest version of the shoot scripts (spoken lines + recording instructions only, all 13 clips). The end card of XATO #13 teases XATO #14 (linking words), which still needs a script.
