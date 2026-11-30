@@ -66,3 +66,6 @@ Open this repo (mirzabek1615732-art/agency-agents, branch ccr-beea6325-4fylzx) s
 
 ## Scripts status
 - `instagram-scripts-batch1.md` (2026-11-29): Ali eps 7-10 scripts (script.json-style lines + captions) and 10 teacher clips T1-T10, posting rhythm, A/B tests. All Uzbek needs native check; IELTS facts marked VERIFY. Next: Ali ep 11 (first full mock result) needs its own script. Recording plan: batch-record teacher clips (T4, T1, T2, T3, T5 for the next 9 days + T7, T8 as backups). T1/T3 add Ali ep 7/9 cutaways after those episodes exist.
+
+## Agents without a terminal (2026-11-30)
+- The 11 chosen agents are also committed in this repo at `.claude/agents/` so any Claude Code session (desktop app or cloud) opened on this repo/branch loads them automatically with no PowerShell. User dislikes PowerShell: prefer the desktop app / cloud sessions on this repo (branch ccr-beea6325-4fylzx) over terminal instructions. Local `~\.claude\agents` copies already installed on the user's PC (11 files) also exist; the `~\instagram` memory copy on the PC may be empty (needs the branch fetch).
