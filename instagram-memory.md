@@ -72,3 +72,6 @@ Open this repo (mirzabek1615732-art/agency-agents, branch ccr-beea6325-4fylzx) s
 
 ## PR status (2026-11-30)
 - PR #1 (this branch -> main) was OPEN and unmerged when checked, although the user said 'merged'. Do not merge on the user's behalf; ask them to confirm/merge on GitHub. Branch `ccr-beea6325-4fylzx` is the source of truth until main has these files.
+
+## Ep 7 build (2026-11-30)
+- User chose to build episodes in their usual chat (not here). Ready-to-paste build prompt for Ep 7: `instagram-ep7-build-prompt.md`. Ep 6 is already posted; ep 7 next, then ep 8-10 (`instagram-scripts-batch1.md`), ep 11 (`instagram-ep11.md`). For each later episode, create a similar build prompt from the script. Ask the user for the result/views after each post and record them here.
