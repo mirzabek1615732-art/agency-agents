@@ -78,3 +78,10 @@ Open this repo (mirzabek1615732-art/agency-agents, branch ccr-beea6325-4fylzx) s
 
 ## Recording sheet (2026-11-30)
 - `instagram-record-week1.md`: batch-recording sheet for this week's own videos (T4, T5, T2, T1, T3 + backups T7, T8), with hook A/B, spoken script, on-screen text and end cards. User will record all at once. After posting, record views/follows per clip here.
+
+## Ali ep 6 performance (Insights, 2026-11-30 10:21, ~13 h after posting)
+- Views 2,575, viewers 2,133, avg watch 20 s (video 63 s), follows 0, profile visits 9. Likes 66, comments 50, reposts 4, shares 3, saves 6.
+- Retention: ~50% gone by ~5 s, ~40% at ~15 s, ~35% at 30-40 s, ~15% near the end. Curve above 'typical reel' early but flat after ~3 h (distribution stalled).
+- Sources: Reels tab 73%, Explore 13.5%, Feed 7.7%, Stories 3.8%. Viewers 12.9% followers / 87.1% non-followers.
+- Age of viewers: 13-17 29.7%, 18-24 24.6%, 25-34 23.8%, 35-44 13.7%, 45-54 4.8%, 55-64 1.9%, 65+ 1.6% (younger than the account's overall audience).
+- Read: comments are high (ending question 'Sen Qorbobodan nima so'rarding?' works) but follows 0 and 9 profile visits -> follow reason too weak; hook/first 5 s loses half; 63 s is long; holiday special got fewer shares/saves than practical skill episodes (14.8K Reel: 50 shares, 52 saves). Plan: practical skill eps 7-10, 45-55 s, faster first 2-3 s, reply to all comments with the next-episode teaser, mid-video 'saqlab qo'y' beat.
