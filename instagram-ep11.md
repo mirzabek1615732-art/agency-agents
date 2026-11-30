@@ -36,8 +36,8 @@ Nuance: one mock does not predict the real result; conditions, topics and a bad 
 ```json
 {"episode":"ep11","title":"ALI VA IELTS: MOCK TEST NATIJASI","scenes":["hook","open","reveal_score","verdict","fix","nuance","improve","ending"],
 "lines":[
-{"id":"l01","scene":"hook","voice":"narrator","text":"MANA BU ALI!"},
-{"id":"l02","scene":"hook","voice":"narrator","text":"Ali birinchi to‘liq mock testni topshirdi. Bugun natija!"},
+{"id":"l01","scene":"hook","voice":"narrator","text":"Ali birinchi to‘liq mock testni topshirdi. Bugun natija!"},
+{"id":"l02","scene":"hook","voice":"narrator","text":"MANA BU ALI!"},
 {"id":"l03","scene":"open","voice":"narrator","text":"Ali yetti ball kutyapti. Konvertni ochdi..."},
 {"id":"a01","scene":"open","voice":"ali","text":"Yetti! Yetti! Albatta yetti!"},
 {"id":"l04","scene":"reveal_score","voice":"narrator","text":"Listening olti yarim. Reading olti. Writing besh yarim. Speaking olti."},

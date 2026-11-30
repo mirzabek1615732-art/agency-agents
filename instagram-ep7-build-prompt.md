@@ -22,9 +22,9 @@ EPISODE
 SCRIPT (script.json lines; spell IELTS as "ayelts" and numerals in words in tts fields, as in ep05/ep06; English lines use the Piper en_GB voice with "lang":"en")
 {"episode":"ep07","title":"ALI VA IELTS LISTENING: SPELLING TUZOG'I","scenes":["hook","form","trap","cost","reveal","nuance","improve","ending"],
 "lines":[
-{"id":"l01","scene":"hook","voice":"narrator","text":"MANA BU ALI!"},
-{"id":"l02","scene":"hook","voice":"narrator","text":"Bugun Ali Listening'da hamma ismni to'g'ri eshitdi!"},
-{"id":"l03","scene":"hook","voice":"narrator","text":"Lekin ball baribir ketdi. Nega?"},
+{"id":"l01","scene":"hook","voice":"narrator","text":"Bugun Ali Listening'da hamma ismni to'g'ri eshitdi!"},
+{"id":"l02","scene":"hook","voice":"narrator","text":"Lekin ball baribir ketdi. Nega?"},
+{"id":"l03","scene":"hook","voice":"narrator","text":"MANA BU ALI!"},
 {"id":"l04","scene":"form","voice":"narrator","text":"Ro'yxatga olish formasi. Familiya aytilyapti."},
 {"id":"e01","scene":"form","voice":"en","lang":"en","text":"My surname is Whitfield. W, H, I, T, F, I, E, L, D."},
 {"id":"a01","scene":"form","voice":"ali","text":"Oson! Vitfild!"},
@@ -42,6 +42,8 @@ SCRIPT (script.json lines; spell IELTS as "ayelts" and numerals in words in tts 
 {"id":"l09","scene":"improve","voice":"narrator","text":"Beshta ismdan beshtasi to'g'ri!"},
 {"id":"l10","scene":"ending","voice":"narrator","text":"Sizga nima qiyinroq: HARFLAR yoki RAQAMLAR?"},
 {"id":"l11","scene":"ending","voice":"narrator","text":"Keyingi qism: Ali essay'ni bir yuz to'qson so'zda tugatdi. Examiner nima deydi?"}]}
+
+COLD OPEN (new rule from Ep6 data: half the viewers left in the first ~5 s because Ep6 opened with scene-setting 'Mana bu Ali. Yangi yil yaqinlashdi, kimdir pul, kimdir yangi kiyim...'): the very first spoken line is the problem/conflict (l01-l02 above), NOT 'MANA BU ALI!'. 'MANA BU ALI!' now comes right after the hook line. No slow establishing shot: Ali + frame-0 hook text visible from frame 0 and the first line spoken within ~0.3 s. Keep total length <= 55 s. Add a mid-video 'saqlab qo'y' beat on the numbered-steps card. Put the next-episode teaser right after the lesson, before the follow tap. Update the 'Hook' rule in SERIES.md as a test and note Ep7's 3-s/average retention vs Ep6 in the series notes.
 
 WORKFLOW (per SERIES.md): script.json -> ElevenLabs VO (eleven_v4, Uzbek) -> check each clip with ElevenLabs Scribe (language_code=uzb) -> scenes against word timings -> QA contact strips around every cut (+-8 frames) -> stems/measure -> render -> master -> thumbnail -> caption. Report any line that reads wrongly instead of silently changing the text.
 

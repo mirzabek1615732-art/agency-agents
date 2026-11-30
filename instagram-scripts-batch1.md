@@ -4,6 +4,9 @@ Written by the Content Creator / TikTok Strategist / Instagram Curator agents. *
 
 Voice keys follow ep05/ep06 script.json: `narrator`, `ali`, `teacher` (Ustoz), English example lines `voice: "en"`, `lang: "en"`. In `align`/`tts` fields spell IELTS as "ayelts" and numerals in words.
 
+## Cold-open rule (2026-11-30)
+Ep6 opened with scene-setting ("Mana bu Ali. Yangi yil yaqinlashdi, kimdir pul, kimdir yangi kiyim...") and ~half the viewers left in ~5 s. Eps 7-11 now start with the problem line; "MANA BU ALI!" comes after it. Ali + hook text on frame 0, <=55 s, mid-video "saqlab qo'y" beat, teaser before the follow tap.
+
 ## 0. Follow reasons (views->follows has been poor)
 1. **Named open loop:** last line promises one specific thing paid off only in the next episode, shown on a card with the next badge.
 2. **Visible arc:** Ali's first full mock test is promised for 11-qism; tag "MOCK TEST: 11-QISMDA" on every episode.
@@ -21,9 +24,9 @@ Ending question: HARFLAR yoki RAQAMLAR — qaysi biri qiyinroq? Cliffhanger: Ali
 ```json
 {"episode":"ep07","title":"ALI VA IELTS LISTENING: SPELLING TUZOG‘I","scenes":["hook","form","trap","cost","reveal","nuance","improve","ending"],
 "lines":[
-{"id":"l01","scene":"hook","voice":"narrator","text":"MANA BU ALI!"},
-{"id":"l02","scene":"hook","voice":"narrator","text":"Bugun Ali Listening'da hamma ismni to‘g‘ri eshitdi!"},
-{"id":"l03","scene":"hook","voice":"narrator","text":"Lekin ball baribir ketdi. Nega?"},
+{"id":"l01","scene":"hook","voice":"narrator","text":"Bugun Ali Listening'da hamma ismni to‘g‘ri eshitdi!"},
+{"id":"l02","scene":"hook","voice":"narrator","text":"Lekin ball baribir ketdi. Nega?"},
+{"id":"l03","scene":"hook","voice":"narrator","text":"MANA BU ALI!"},
 {"id":"l04","scene":"form","voice":"narrator","text":"Ro‘yxatga olish formasi. Familiya aytilyapti."},
 {"id":"e01","scene":"form","voice":"en","lang":"en","text":"My surname is Whitfield. W, H, I, T, F, I, E, L, D."},
 {"id":"a01","scene":"form","voice":"ali","text":"Oson! Vitfild!"},
@@ -66,8 +69,8 @@ Scenes: hook topic stuck verdict reveal nuance improve ending. Ending question: 
 ```json
 {"episode":"ep08","title":"ALI VA IELTS WRITING 2: 250 SO‘ZGA YETOLMADI!","scenes":["hook","topic","stuck","verdict","reveal","nuance","improve","ending"],
 "lines":[
-{"id":"l01","scene":"hook","voice":"narrator","text":"MANA BU ALI!"},
-{"id":"l02","scene":"hook","voice":"narrator","text":"Ali Writing Task 2 yozdi, lekin 250 so‘zga yeta olmadi!"},
+{"id":"l01","scene":"hook","voice":"narrator","text":"Ali Writing Task 2 yozdi, lekin 250 so‘zga yeta olmadi!"},
+{"id":"l02","scene":"hook","voice":"narrator","text":"MANA BU ALI!"},
 {"id":"l03","scene":"topic","voice":"narrator","text":"Mavzu: uydan ishlash yaxshimi, ofisdami?"},
 {"id":"a01","scene":"topic","voice":"ali","text":"Uydan ishlash yaxshi. Chunki... yaxshi!"},
 {"id":"l04","scene":"stuck","voice":"narrator","text":"Hisoblaymiz: bir yuz qirq so‘z. Vaqt ketyapti!"},
@@ -109,8 +112,8 @@ Reveal: gripping film / impressive result / delicious soup. Nuance gag: "grippin
 ```json
 {"episode":"ep09","title":"ALI VA IELTS VOCABULARY: VERY GOOD KASALLIGI!","scenes":["hook","exam","cost","reveal","nuance","improve","ending"],
 "lines":[
-{"id":"l01","scene":"hook","voice":"narrator","text":"MANA BU ALI!"},
-{"id":"l02","scene":"hook","voice":"narrator","text":"Ali'da yangi kasallik topildi: very good kasalligi!"},
+{"id":"l01","scene":"hook","voice":"narrator","text":"Ali'da yangi kasallik topildi: very good kasalligi!"},
+{"id":"l02","scene":"hook","voice":"narrator","text":"MANA BU ALI!"},
 {"id":"e01","scene":"exam","voice":"en","lang":"en","text":"Do you enjoy living in your city?"},
 {"id":"a01","scene":"exam","voice":"ali","lang":"en","text":"Yes. It's very good. Very, very good!"},
 {"id":"e02","scene":"exam","voice":"en","lang":"en","text":"Why?"},
@@ -151,8 +154,8 @@ Beat: montage of 4 skill icons (ep 7-10); Ustoz asks if he's ready for a full mo
 ```json
 {"episode":"ep10","title":"ALI VA IELTS SPEAKING PART 2: 10 SONIYADA JIM QOLDI!","scenes":["hook","card","freeze","reveal","nuance","improve","ending"],
 "lines":[
-{"id":"l01","scene":"hook","voice":"narrator","text":"MANA BU ALI!"},
-{"id":"l02","scene":"hook","voice":"narrator","text":"Speaking Part 2! Bir daqiqa tayyorlanish, ikki daqiqagacha gapirish."},
+{"id":"l01","scene":"hook","voice":"narrator","text":"Speaking Part 2! Bir daqiqa tayyorlanish, ikki daqiqagacha gapirish."},
+{"id":"l02","scene":"hook","voice":"narrator","text":"MANA BU ALI!"},
 {"id":"e01","scene":"card","voice":"en","lang":"en","text":"Describe a trip you remember. You should say: where you went, who you went with, what you did, and why it was memorable."},
 {"id":"l03","scene":"card","voice":"narrator","text":"Ali bir daqiqada butun javobni yozib chiqdi!"},
 {"id":"a01","scene":"freeze","voice":"ali","lang":"en","text":"I... went... to... Samarkand... and..."},
