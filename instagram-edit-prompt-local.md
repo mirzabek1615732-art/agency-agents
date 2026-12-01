@@ -55,6 +55,12 @@ e) Only if needed: MakeMyClip editor (npx skills add MakeMyClip/editor) for remo
 
 5) HOW TO EDIT (per the editor sheets)
 - FIRST-SECOND RULE (XATO #1 lost 50% of viewers in 2 s, skip rate 63%): frame 0 shows the HOOK TEXT itself (big, 2 lines, centre), NEVER a generic title like 'IELTS'; open at 120% punch-in so my face fills the frame; in the first second show the conflict visually (the wrong answer with a red X, the wrong word crossed out); my first word is spoken on frame 0. Make the cover/thumbnail the hook text too.
+- OPENINGS for XATO #2-#5 (voice already recorded, so change only on-screen text, order and visuals; keep my words):
+  * #2 Whitfield: start on the challenge. Frame 0 text: "BU FAMILIYANI YOZING" + blank slots "W _ _ _ _ _ _ _ _"; spoken hook line on frame 0. Letters fill in only later (payoff).
+  * #3 hard words: start on the choice. Frame 0: two sentences A "The policy is good." / B "The policy is beneficial." + "QAYSI BIRI YAXSHIROQ?" (if B2/B3 audio fits, open on it and put the hook line second).
+  * #4 very good: my hook is a command ("Very good deyishni bas qiling..."), so make the TEXT a promise of a list: frame 0 "'VERY GOOD' O'RNIGA 4 TA SO'Z" with "1/4" counter and "very good" crossed out in red; reveal pairs one by one.
+  * #5 False/Not Given: start as a quiz. Frame 0: passage line "The museum opens at nine." + statement "It opens at ten." + "TRUE / FALSE / NOT GIVEN? 3 SONIYA"; answer stamp comes after.
+  * All: text panel on a semi-dark band so the busy certificate wall / IELTS poster behind me does not compete; keep text clear of the top UI; 120% punch-in + text slam + SFX in the first second.
 - Output 1080x1920, 30 fps, H.264 + AAC, about -16 LUFS, true peak <= -1 dBTP. Text outside the top 220 px and bottom 380 px.
 - Pick the best take for each block (fewest stumbles, cleanest audio; hook A or B as I recorded). Tell me which takes you chose. Frame 0 = hook text on screen with me already speaking; no greeting, no dead air.
 - Jump cut at every block, trim breaths to 2-4 frames (KEEP deliberate pauses: the 2 s silence in XATO #2, the 1 s pause in XATO #6). Alternate 100% and 110-120% punch-in; never hold one framing longer than 3.5 s. Pattern interrupts at ~7 s and ~15 s per the sheets. 30 ms audio fades at every cut.
